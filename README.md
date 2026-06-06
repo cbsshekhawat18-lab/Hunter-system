@@ -30,3 +30,8 @@ Press **AWAKEN** (or `Enter` / `Space`) to ascend, and **RESET** to return.
 
 **Chandrabhan Shekhawat** — Gigai Kripa Services
 🔗 https://gigaikripaservices.com/
+
+## License
+
+Released under the [MIT License](LICENSE) — free for anyone to use, modify, and
+distribute. Please keep the author/copyright notice on reuse.
