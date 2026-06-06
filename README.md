@@ -1,4 +1,4 @@
-# UI_anime — THE SYSTEM // Awakening Interface
+# Hunter System — THE SYSTEM // Awakening Interface
 
 An anime-style "status window" HUD inspired by *Solo Leveling* — a single self-contained
 HTML file featuring a 3D crystal core (Three.js), glassmorphism panels, animated stat bars,
